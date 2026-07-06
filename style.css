@@ -1,0 +1,3142 @@
+/* ==========================================
+   Sunrise Explorer Oman
+   Premium Travel Website
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    padding:18px 0;
+    transition:.4s;
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(12px);
+}
+
+.navbar-brand{
+    color:#fff !important;
+    font-size:30px;
+    letter-spacing:1px;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:20px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#FFD700 !important;
+}
+
+.btn-warning{
+    background:#FFD700;
+    border:none;
+    color:#000;
+    font-weight:600;
+}
+
+.btn-warning:hover{
+    background:#ffca08;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    position:relative;
+    height:100vh;
+    background:url("../images/hero/hero.jpg") center center/cover no-repeat;
+}
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+}
+
+.hero .container{
+    position:relative;
+    z-index:10;
+}
+
+.hero h1{
+    font-size:70px;
+    line-height:1.2;
+}
+
+.hero p{
+    max-width:650px;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn-lg{
+    padding:14px 40px;
+    border-radius:40px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px){
+
+.hero h1{
+font-size:48px;
+}
+
+.navbar{
+background:#111;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.btn-lg{
+padding:12px 28px;
+margin-top:10px;
+}
+
+}
+/*================ SEARCH SECTION ================*/
+
+.search-section{
+
+margin-top:-70px;
+position:relative;
+z-index:100;
+
+}
+
+.search-box{
+
+background:#fff;
+padding:35px;
+border-radius:20px;
+
+}
+
+/*================ TOUR CARD ================*/
+
+.featured{
+
+padding-top:90px;
+
+}
+
+.tour-card{
+
+background:#fff;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+transition:.4s;
+
+}
+
+.tour-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+
+}
+
+.tour-card img{
+
+height:260px;
+
+width:100%;
+
+object-fit:cover;
+
+}
+
+.tour-content{
+
+padding:25px;
+
+}
+
+.tour-content h5{
+
+color:#ff9800;
+
+margin:20px 0;
+
+font-weight:bold;
+
+}
+/*================ DESTINATIONS =================*/
+
+.destination-card{
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:20px;
+
+cursor:pointer;
+
+}
+
+.destination-card img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.destination-card:hover img{
+
+transform:scale(1.1);
+
+}
+
+.destination-overlay{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+right:0;
+
+padding:25px;
+
+background:linear-gradient(transparent,rgba(0,0,0,.85));
+
+color:#fff;
+
+}
+
+/*================ WHY US =================*/
+
+.why-us img{
+
+width:100%;
+
+}
+
+.why-us h5{
+
+color:#f5a623;
+
+font-weight:600;
+
+}
+/*================ STATS ================*/
+
+.stats{
+
+background:#111;
+
+color:#fff;
+
+}
+
+.stat-box h2{
+
+font-size:55px;
+
+color:#FFD700;
+
+font-weight:700;
+
+}
+
+/*================ TESTIMONIALS ================*/
+
+.testimonial-card{
+
+background:#fff;
+
+padding:30px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+.testimonial-card img{
+
+width:90px;
+
+height:90px;
+
+border-radius:50%;
+
+margin-bottom:20px;
+
+}
+
+/*================ NEWSLETTER ================*/
+
+.newsletter{
+
+padding:80px 0;
+
+background:#FFD700;
+
+}
+
+.newsletter-box{
+
+text-align:center;
+
+}
+
+
+/*=========================
+ TOUR CATEGORIES
+=========================*/
+
+.categories{
+
+padding:100px 0;
+
+background:#fff;
+
+}
+
+.section-title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+font-size:42px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.section-title p{
+
+color:#777;
+
+font-size:18px;
+
+}
+
+.category-box{
+
+background:#fff;
+
+padding:40px 30px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+margin-bottom:30px;
+
+}
+
+.category-box:hover{
+
+transform:translateY(-12px);
+
+}
+
+.category-box i{
+
+font-size:55px;
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.category-box h4{
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.category-box p{
+
+color:#666;
+
+}
+/*==========================
+GALLERY
+==========================*/
+
+.gallery{
+
+padding:100px 0;
+
+background:#f7f7f7;
+
+}
+
+.gallery-item{
+
+overflow:hidden;
+
+border-radius:20px;
+
+margin-bottom:30px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.10);
+
+cursor:pointer;
+
+}
+
+.gallery-item img{
+
+width:100%;
+
+height:300px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.gallery-item:hover img{
+
+transform:scale(1.15);
+
+}
+/*==========================
+LATEST TOURS
+==========================*/
+
+.latest-tours{
+
+padding:100px 0;
+
+background:#fff;
+
+}
+
+.latest-card{
+
+background:#fff;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+margin-bottom:30px;
+
+}
+
+.latest-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.latest-image{
+
+position:relative;
+
+}
+
+.latest-image img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+}
+
+.latest-image span{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+background:#FFD700;
+
+padding:10px 18px;
+
+border-radius:30px;
+
+font-weight:bold;
+
+}
+
+.latest-content{
+
+padding:30px;
+
+}
+
+.latest-content h3{
+
+margin-bottom:15px;
+
+font-weight:700;
+
+}
+
+.latest-content p{
+
+color:#666;
+
+margin-bottom:20px;
+
+}
+/*==========================
+BOOKING BANNER
+==========================*/
+
+.booking-banner{
+
+padding:90px 0;
+
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("../images/banner/banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+color:#fff;
+
+}
+
+.booking-banner h2{
+
+font-size:45px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.booking-banner p{
+
+font-size:18px;
+
+color:#ddd;
+
+}
+
+.booking-banner .btn{
+
+padding:15px 40px;
+
+font-size:18px;
+
+border-radius:50px;
+
+}
+/*==========================
+FAQ
+==========================*/
+
+.faq-section{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.accordion-item{
+
+margin-bottom:20px;
+
+border:none;
+
+border-radius:15px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.accordion-button{
+
+font-weight:600;
+
+padding:20px;
+
+}
+
+.accordion-button:not(.collapsed){
+
+background:#FFD700;
+
+color:#000;
+
+}
+/*==========================
+CONTACT SECTION
+==========================*/
+
+.contact-section{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.contact-form .form-control{
+
+padding:15px;
+
+border-radius:12px;
+
+border:1px solid #ddd;
+
+}
+
+.contact-form textarea{
+
+resize:none;
+
+}
+
+.contact-info{
+
+background:#111;
+
+color:#c91818;
+
+padding:40px;
+
+border-radius:20px;
+
+height:100%;
+
+}
+
+.info-box{
+
+display:flex;
+
+align-items:flex-start;
+
+margin-bottom:25px;
+
+}
+
+.info-box i{
+
+font-size:28px;
+
+color:#FFD700;
+
+margin-right:20px;
+
+}
+/*==========================
+MAP
+==========================*/
+
+.map-section{
+
+margin:0;
+
+padding:0;
+
+}
+
+.map-section iframe{
+
+display:block;
+
+}
+/*==========================
+PAGE LOADER
+==========================*/
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#111;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+z-index:99999;
+
+}
+
+.loader-circle{
+
+width:70px;
+
+height:70px;
+
+border:6px solid #444;
+
+border-top:6px solid #FFD700;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+.navbar.scrolled{
+
+background:#111 !important;
+
+padding:12px 0;
+
+transition:.4s;
+
+}
+.reveal{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+/*==========================
+FOOTER
+==========================*/
+
+.footer{
+
+background:#0d0d0d;
+
+color:#ddd;
+
+padding:80px 0 30px;
+
+}
+
+.footer h4{
+
+color:#FFD700;
+
+margin-bottom:25px;
+
+}
+
+.footer ul{
+
+list-style:none;
+
+padding:0;
+
+}
+
+.footer li{
+
+margin-bottom:12px;
+
+}
+
+.footer a{
+
+color:#ddd;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.footer a:hover{
+
+color:#FFD700;
+
+}
+
+.social-icons{
+
+margin-top:25px;
+
+}
+
+.social-icons a{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+width:45px;
+
+height:45px;
+
+background:#FFD700;
+
+color:#000;
+
+border-radius:50%;
+
+margin-right:10px;
+
+font-size:18px;
+
+transition:.4s;
+
+}
+
+.social-icons a:hover{
+
+transform:translateY(-8px);
+
+}
+/*==========================
+PARTNERS
+==========================*/
+
+.partners{
+
+padding:90px 0;
+
+background:#ffffff;
+
+}
+
+.partner-logo{
+
+width:140px;
+
+max-width:100%;
+
+opacity:.7;
+
+transition:.4s;
+
+filter:grayscale(100%);
+
+}
+
+.partner-logo:hover{
+
+opacity:1;
+
+filter:grayscale(0);
+
+transform:scale(1.1);
+
+}
+/*==========================
+VIDEO SECTION
+==========================*/
+
+.video-section{
+
+position:relative;
+
+padding:160px 0;
+
+background:url("../images/video/1.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+overflow:hidden;
+
+}
+
+.video-overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.60);
+
+}
+
+.video-section .container{
+
+position:relative;
+
+z-index:10;
+
+}
+
+.video-section h2{
+
+color:#fff;
+
+font-size:50px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.video-section p{
+
+color:#ddd;
+
+font-size:18px;
+
+margin-bottom:40px;
+
+}
+
+.play-btn{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+width:90px;
+
+height:90px;
+
+background:#FFD700;
+
+border-radius:50%;
+
+font-size:40px;
+
+color:#000;
+
+text-decoration:none;
+
+transition:.4s;
+
+}
+
+.play-btn:hover{
+
+transform:scale(1.1);
+
+color:#000;
+
+}
+/*=========================
+ABOUT HERO
+=========================*/
+
+.about-hero{
+
+position:relative;
+
+height:100vh;
+
+background:url("../images/about/about-banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.about-overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+background:rgba(34, 34, 34, 0.6);
+/* background:rgba(29, 28, 28, 0.925); */
+
+}
+
+.about-hero .container{
+
+position:relative;
+
+z-index:10;
+
+}
+
+.about-hero h1{
+
+font-size:65px;
+
+font-weight:800;
+
+color:#f3ecec;
+
+margin-bottom:25px;
+
+}
+
+.about-hero p{
+
+font-size:20px;
+
+max-width:700px;
+
+color:#ddd;
+
+margin-bottom:35px;
+
+}
+/*==========================
+OUR STORY
+==========================*/
+
+.our-story{
+
+padding:100px 0;
+
+background:#fff;
+
+}
+
+.subtitle{
+
+display:inline-block;
+
+color:#f4b400;
+
+font-weight:700;
+
+letter-spacing:2px;
+
+margin-bottom:15px;
+
+}
+
+.our-story h2{
+
+font-size:48px;
+
+font-weight:700;
+
+margin-bottom:25px;
+
+}
+
+.our-story p{
+
+font-size:17px;
+
+line-height:30px;
+
+color:#666;
+
+}
+
+.our-story img{
+
+border-radius:25px;
+
+transition:.4s;
+
+}
+
+.our-story img:hover{
+
+transform:scale(1.03);
+
+}
+
+.our-story h3{
+
+font-size:40px;
+
+font-weight:700;
+
+color:#f4b400;
+
+}
+/*==========================
+MISSION & VISION
+==========================*/
+
+.mission-section{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.mission-card{
+
+background:#fff;
+
+padding:45px 30px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.mission-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.mission-icon{
+
+width:90px;
+
+height:90px;
+
+margin:auto;
+
+background:#FFD700;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:38px;
+
+margin-bottom:25px;
+
+color:#000;
+
+}
+
+.mission-card h3{
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.mission-card p{
+
+color:#666;
+
+line-height:28px;
+
+}
+/*==========================
+TEAM
+==========================*/
+
+.team-section{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.team-card{
+
+background:#fff;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+margin-bottom:30px;
+
+}
+
+.team-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.team-card img{
+
+width:180px;
+
+height:180px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+margin-bottom:20px;
+
+border:6px solid #FFD700;
+
+}
+
+.team-card h4{
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+
+.team-card span{
+
+color:#777;
+
+display:block;
+
+margin-bottom:20px;
+
+}
+
+.team-social a{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+width:42px;
+
+height:42px;
+
+background:#FFD700;
+
+color:#000;
+
+border-radius:50%;
+
+margin:0 5px;
+
+}
+/*==========================
+ACHIEVEMENTS
+==========================*/
+
+.achievement-section{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.achievement-box{
+
+background:#fff;
+
+padding:45px 25px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+margin-bottom:30px;
+
+}
+
+.achievement-box:hover{
+
+transform:translateY(-10px);
+
+}
+
+.achievement-box i{
+
+font-size:55px;
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.achievement-box h2{
+
+font-size:42px;
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+
+.achievement-box p{
+
+color:#666;
+
+margin:0;
+
+}
+/*==========================
+AWARDS
+==========================*/
+
+.awards-section{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.award-card{
+
+background:#fff;
+
+padding:45px 30px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.award-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.award-card i{
+
+font-size:60px;
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.award-card h4{
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.award-card p{
+
+color:#666;
+
+line-height:28px;
+
+}
+/*==========================
+TIMELINE
+==========================*/
+
+.timeline-section{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.timeline{
+
+border-left:4px solid #FFD700;
+
+padding-left:35px;
+
+}
+
+.timeline-item{
+
+margin-bottom:40px;
+
+position:relative;
+
+}
+
+.timeline-item::before{
+
+content:"";
+
+width:18px;
+
+height:18px;
+
+background:#FFD700;
+
+border-radius:50%;
+
+position:absolute;
+
+left:-45px;
+
+top:8px;
+
+}
+
+.timeline-item h4{
+
+font-weight:700;
+
+margin-bottom:10px;
+
+color:#000;
+
+}
+
+.timeline-item p{
+
+color:#666;
+
+margin:0;
+
+}
+/*==========================
+WHY TRAVELERS
+==========================*/
+
+.why-travelers{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.choose-card{
+
+padding:40px;
+
+text-align:center;
+
+border-radius:20px;
+
+background:#fff;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.choose-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.choose-card i{
+
+font-size:55px;
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.choose-card h4{
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.choose-card p{
+
+color:#666;
+
+line-height:28px;
+
+}
+/*==========================
+ABOUT CTA
+==========================*/
+
+.about-cta{
+
+padding:90px 0;
+
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("../images/about/cta-bg.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+color:#fff;
+
+}
+
+.about-cta h2{
+
+font-size:48px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.about-cta p{
+
+font-size:18px;
+
+color:#ddd;
+
+}
+/*==========================
+NEWSLETTER ABOUT
+==========================*/
+
+.newsletter-about{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.newsletter-about h2{
+
+font-size:48px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.newsletter-about p{
+
+font-size:18px;
+
+color:#666;
+
+margin-bottom:35px;
+
+}
+
+.newsletter-form .form-control{
+
+height:60px;
+
+border-radius:50px 0 0 50px;
+
+padding-left:25px;
+
+}
+
+.newsletter-form .btn{
+
+border-radius:0 50px 50px 0;
+
+padding:0 35px;
+
+}
+/*==========================
+SCROLL TOP
+==========================*/
+
+#scrollTop{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+background:#FFD700;
+
+color:#000;
+
+border-radius:50%;
+
+font-size:22px;
+
+display:none;
+
+z-index:999;
+
+transition:.4s;
+
+}
+
+#scrollTop:hover{
+
+transform:translateY(-6px);
+
+}
+/*=========================
+TOURS HERO
+=========================*/
+
+.tour-hero{
+
+position:relative;
+
+height:100vh;
+
+background:url("../images/tours/tours-banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.tour-overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.60);
+
+}
+
+.tour-hero .container{
+
+position:relative;
+
+z-index:10;
+
+}
+
+.tour-hero h1{
+
+font-size:70px;
+
+font-weight:800;
+
+color:#fff;
+
+margin-bottom:20px;
+
+}
+
+.tour-hero p{
+
+font-size:20px;
+
+max-width:700px;
+
+color:#ddd;
+
+margin-bottom:35px;
+
+}
+
+.tour-search{
+
+padding:80px 0;
+
+background:#fff;
+
+}
+/*==========================
+TOUR GRID
+==========================*/
+
+.tour-grid{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.tour-card{
+
+background:#fff;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.tour-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.tour-card img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+}
+
+.tour-content{
+
+padding:25px;
+
+}
+
+.tour-content h4{
+
+font-weight:700;
+
+margin:15px 0;
+
+}
+
+.tour-meta{
+
+display:flex;
+
+justify-content:space-between;
+
+margin:20px 0;
+
+color:#666;
+
+}
+
+.tour-price{
+
+font-size:30px;
+
+font-weight:700;
+
+color:#f4b400;
+
+margin-bottom:20px;
+
+}
+
+.tour-buttons{
+
+display:flex;
+
+justify-content:space-between;
+
+gap:10px;
+
+}
+/*==========================
+SPECIAL OFFER
+==========================*/
+
+.special-offer{
+
+padding:90px 0;
+
+background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url("../images/tours/offer-bg.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+color:#fff;
+
+}
+
+.special-offer h2{
+
+font-size:48px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.special-offer p{
+
+font-size:18px;
+
+color:#ddd;
+
+margin:0;
+
+}
+/*==========================
+PAGINATION
+==========================*/
+
+.tour-pagination{
+
+padding:70px 0;
+
+background:#fff;
+
+}
+
+.pagination .page-link{
+
+width:50px;
+
+height:50px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+margin:0 8px;
+
+border:none;
+
+color:#000;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.pagination .active .page-link{
+
+background:#FFD700;
+
+color:#000;
+
+}
+/*==========================
+TESTIMONIALS
+==========================*/
+
+.tour-testimonials{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.testimonial-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.testimonial-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.testimonial-card img{
+
+width:90px;
+
+height:90px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+margin-bottom:20px;
+
+border:4px solid #FFD700;
+
+}
+
+.stars{
+
+color:#FFD700;
+
+font-size:20px;
+
+margin-bottom:15px;
+
+}
+/*==========================
+TOUR DETAILS HERO
+==========================*/
+
+.tour-details-hero{
+
+height:100vh;
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+background-image:
+linear-gradient(rgba(0,0,0,.45),rgba(255, 252, 252, 0.45)),
+url("../images/tours/desert-banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+}
+
+.tour-details-hero .overlay{
+
+display:none;
+
+}
+
+.tour-details-hero h1{
+
+font-size:90px;
+
+font-weight:800;
+
+color:#fff;
+
+line-height:1.05;
+
+margin-bottom:25px;
+
+max-width:700px;
+
+}
+
+.tour-details-hero p{
+
+font-size:24px;
+
+color:#f2f2f2;
+
+max-width:650px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+}
+
+.tour-details-hero .btn{
+
+padding:18px 40px;
+
+font-size:20px;
+
+font-weight:700;
+
+border-radius:8px;
+
+}
+
+.tour-details-hero .badge{
+
+padding:12px 22px;
+
+font-size:16px;
+
+margin-bottom:30px;
+
+}
+/*==========================
+TOUR DETAILS
+==========================*/
+
+.tour-details{
+
+background:#f8f9fa;
+
+}
+
+.info-box{
+
+background:#fff;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:15px;
+
+margin-bottom:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.info-box i{
+
+font-size:40px;
+
+color:#FFD700;
+
+margin-bottom:15px;
+
+display:block;
+
+}
+
+.tour-highlights{
+
+margin-top:25px;
+
+padding-left:20px;
+
+}
+
+.tour-highlights li{
+
+margin-bottom:15px;
+
+font-size:17px;
+
+}
+
+.booking-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:20px;
+
+position:sticky;
+
+top:120px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.booking-card h3{
+
+font-size:45px;
+
+font-weight:700;
+
+color:#f4b400;
+
+}
+/*==========================
+TOUR GALLERY
+==========================*/
+
+.tour-gallery{
+
+background:#fff;
+
+}
+
+.gallery-img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+transition:.4s;
+
+cursor:pointer;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.gallery-img:hover{
+
+transform:scale(1.05);
+
+}
+/*==========================
+ITINERARY
+==========================*/
+
+.tour-itinerary{
+
+background:#f8f9fa;
+
+}
+
+.itinerary-box{
+
+background:#fff;
+
+padding:30px;
+
+border-left:6px solid #FFD700;
+
+margin-bottom:25px;
+
+border-radius:12px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.itinerary-box h4{
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+/*==========================
+INCLUDED EXCLUDED
+==========================*/
+
+.included-section{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.include-box,
+.exclude-box{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+height:100%;
+
+}
+
+.include-box h2,
+.exclude-box h2{
+
+font-size:30px;
+
+margin-bottom:25px;
+
+font-weight:700;
+
+}
+
+.include-box ul,
+.exclude-box ul{
+
+list-style:none;
+
+padding:0;
+
+margin:0;
+
+}
+
+.include-box li,
+.exclude-box li{
+
+padding:12px 0;
+
+border-bottom:1px solid #eee;
+
+font-size:17px;
+
+}
+/*==========================
+MAP
+==========================*/
+
+.tour-map{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.map-box{
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+/*==========================
+REVIEWS
+==========================*/
+
+.tour-reviews{
+
+padding:100px 0;
+
+background:#fff;
+
+}
+
+.review-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.review-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.review-card img{
+
+width:90px;
+
+height:90px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+margin-bottom:20px;
+
+border:4px solid #FFD700;
+
+}
+/*==========================
+FEATURED TOUR IMAGE
+==========================*/
+
+.tour-featured-image{
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+.tour-featured-image img{
+
+width:100%;
+
+height:550px;
+
+object-fit:cover;
+
+transition:.5s;
+
+display:block;
+
+}
+
+.tour-featured-image:hover img{
+
+transform:scale(1.05);
+
+}
+
+.tour-badge{
+
+position:absolute;
+
+top:20px;
+
+left:20px;
+
+background:#FFD700;
+
+color:#000;
+
+padding:10px 20px;
+
+font-weight:700;
+
+border-radius:30px;
+
+font-size:15px;
+
+}
+/*==========================
+BOOKING HERO
+==========================*/
+
+.booking-hero{
+
+height:100vh;
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+background-image:
+
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+
+url("../images/booking/booking-banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+}
+
+.booking-hero .overlay{
+
+display:none;
+
+}
+
+.booking-hero h1{
+
+font-size:82px;
+
+font-weight:800;
+
+color:#fff;
+
+margin-bottom:20px;
+
+}
+
+.booking-hero p{
+
+font-size:22px;
+
+color:#eee;
+
+max-width:650px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+}
+.booking-form{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.booking-form input,
+
+.booking-form textarea,
+
+.booking-form select{
+
+height:55px;
+
+border-radius:10px;
+
+}
+
+.booking-form textarea{
+
+height:auto;
+
+}
+/*==========================
+BOOKING SUMMARY
+==========================*/
+
+.booking-summary{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:20px;
+
+position:sticky;
+
+top:120px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.booking-summary h3{
+
+font-weight:700;
+
+margin-bottom:25px;
+
+}
+
+.summary-item{
+
+display:flex;
+
+justify-content:space-between;
+
+margin:18px 0;
+
+font-size:17px;
+
+}
+
+.summary-total{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-top:20px;
+
+}
+
+.summary-total h2{
+
+color:#f4b400;
+
+font-size:40px;
+
+font-weight:800;
+
+}
+/*==========================
+GUEST COUNTER
+==========================*/
+
+.guest-box{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+overflow:hidden;
+
+height:55px;
+
+}
+
+.guest-box button{
+
+width:60px;
+
+height:55px;
+
+border:none;
+
+background:#FFD700;
+
+font-size:26px;
+
+font-weight:700;
+
+cursor:pointer;
+
+}
+
+.guest-box input{
+
+border:none;
+
+text-align:center;
+
+font-size:20px;
+
+width:100%;
+
+}
+/*==========================
+PAYMENT METHODS
+==========================*/
+
+.payment-methods{
+
+background:#fff;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+margin-top:35px;
+
+}
+
+.payment-option{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+padding:18px;
+
+border:2px solid #eee;
+
+border-radius:12px;
+
+margin-bottom:15px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.payment-option:hover{
+
+border-color:#FFD700;
+
+background:#fff8dc;
+
+}
+
+.payment-option i{
+
+font-size:28px;
+
+color:#f4b400;
+
+}
+
+.payment-option input{
+
+transform:scale(1.2);
+
+}
+/*==========================
+PROMO CODE
+==========================*/
+
+.promo-box{
+
+background:#fff;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+margin-top:35px;
+
+}
+/*==========================
+CONTACT HERO
+==========================*/
+
+.contact-hero{
+
+height:100vh;
+
+background:
+
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+
+url("../images/contact/contact-banner.png");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+align-items:center;
+
+position:relative;
+
+}
+
+.contact-hero .overlay{
+
+display:none;
+
+}
+
+.contact-hero .hero-content{
+
+max-width:700px;
+
+}
+
+.contact-hero h1{
+
+font-size:80px;
+
+font-weight:800;
+
+color:#fff;
+
+line-height:1.1;
+
+margin-bottom:25px;
+
+}
+
+.contact-hero p{
+
+font-size:22px;
+
+color:#eee;
+
+margin-bottom:35px;
+
+line-height:1.8;
+
+}
+
+.contact-info-section{
+
+margin-top:-90px;
+
+position:relative;
+
+z-index:10;
+
+padding-bottom:80px;
+
+}
+
+.info-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.info-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.info-card i{
+
+font-size:45px;
+
+color:#ffc107;
+
+margin-bottom:20px;
+
+}
+
+.info-card h4{
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+/*==============================
+CONTACT FORM
+==============================*/
+
+.contact-form-section{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.contact-form-card{
+
+background:#fff;
+
+padding:45px;
+
+border-radius:25px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+}
+
+.contact-form-card h2{
+
+font-weight:800;
+
+margin-bottom:10px;
+
+}
+
+.contact-form-card p{
+
+margin-bottom:35px;
+
+color:#777;
+
+}
+
+.contact-btn{
+
+width:100%;
+
+height:60px;
+
+font-size:20px;
+
+font-weight:700;
+
+border-radius:10px;
+
+}
+
+.map-card{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:25px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+height:100%;
+
+}
+
+.map-card h3{
+
+margin-bottom:25px;
+
+font-weight:700;
+
+}
+/*==============================
+NEWSLETTER
+==============================*/
+
+.newsletter-section{
+
+padding:100px 0;
+
+background:#111;
+
+}
+
+.newsletter-box{
+
+background:#1d1d1d;
+
+padding:60px;
+
+border-radius:25px;
+
+color:#fff;
+
+}
+
+.newsletter-box h2{
+
+font-size:42px;
+
+font-weight:800;
+
+margin-bottom:15px;
+
+}
+
+.newsletter-box p{
+
+color:#ccc;
+
+}
+
+.newsletter-form input{
+
+height:60px;
+
+border:none;
+
+}
+
+.newsletter-form button{
+
+height:60px;
+
+font-weight:700;
+
+}
+
+/*==============================
+WHATSAPP
+==============================*/
+
+.whatsapp-btn{
+
+position:fixed;
+
+right:30px;
+
+bottom:95px;
+
+width:60px;
+
+height:60px;
+
+background:#25D366;
+
+color:#fff;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+font-size:30px;
+
+text-decoration:none;
+
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+z-index:999;
+
+transition:.3s;
+
+}
+
+.whatsapp-btn:hover{
+
+transform:scale(1.1);
+
+color:#fff;
+
+}
+
+/*==============================
+SCROLL TOP
+==============================*/
+
+.scroll-top{
+
+position:fixed;
+
+right:30px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+background:#ffc107;
+
+border-radius:50%;
+
+display:none;
+
+font-size:22px;
+
+font-weight:bold;
+
+z-index:999;
+
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.scroll-top.show{
+
+display:block;
+
+}
+/*================================
+PRELOADER
+================================*/
+
+#preloader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#111;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:999999;
+
+transition:.7s;
+
+}
+
+.loader{
+
+text-align:center;
+
+}
+
+.circle{
+
+width:80px;
+
+height:80px;
+
+border:5px solid rgba(255,255,255,.2);
+
+border-top:5px solid #ffc107;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin:auto;
+
+margin-bottom:20px;
+
+}
+
+.loader h2{
+
+color:#fff;
+
+font-weight:700;
+
+letter-spacing:2px;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+.dark-mode{
+
+background:#121212;
+
+color:#fff;
+
+}
+
+.dark-mode section{
+
+background:#181818 !important;
+
+}
+
+.dark-mode .card,
+
+.dark-mode .booking-card,
+
+.dark-mode .summary-card,
+
+.dark-mode .info-card{
+
+background:#222;
+
+color:#fff;
+
+}
+.hero-video{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+z-index:-2;
+
+}
